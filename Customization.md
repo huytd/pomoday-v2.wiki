@@ -82,3 +82,11 @@ Below is the sample CSS content for Solarized theme, in both light and dark mode
   background: #002b36;
 }
 ```
+
+Screenshots:
+
+![](https://i.imgur.com/VDWIUWy.png)
+
+![](https://i.imgur.com/8Ck7Q1c.png)
+
+**Please note that it will not change anything in your browser, the themed browser style in the above screenshots was done via a separated plugin.**
