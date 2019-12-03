@@ -1,5 +1,3 @@
-# Quick Start
-
 Pomoday is a web-based and keyboard-oritented task management application, that mean, you can do almost everything without leaving your keyboard.
 
 Everything you can do in Pomoday are done via a command bar, you can press `i` to open a quick command bar or `I` to open a multiline command bar.
